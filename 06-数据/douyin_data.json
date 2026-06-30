@@ -1,0 +1,837 @@
+{
+  "fetch_time": "2026-06-25T09:33:23.867779",
+  "page_url": "https://creator.douyin.com/creator-micro/data-center",
+  "videos": [
+    {
+      "id": "7654875535675831793",
+      "title": "这个模版治好了我的瞎忙 不花钱，不学新工具，每天只需要10分钟。我给自己做了一个模板，每天就填5个空： \n- 今天我做了什么（列3件）\n- 今天没做成什么（1件）\n- 今天最有价值的1件事（必须填）\n- 今天的一个觉察（一句话）\n- 明天最重要的一件事（必须填）#高效问答 #1分钟复盘 #高效复盘技巧 #高效测试方法 #提升自己",
+      "create_time": "1782289598",
+      "create_time_readable": "06/24 16:26",
+      "duration_s": 78,
+      "duration_display": "1:18",
+      "cover_url": "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oceQcEtcA2iIKBL18coiio4HEBCf3507DwBlA7~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=5EiuBswOZGMBCELbjCkjV84YUP0%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+      "view_count": 11824,
+      "like_count": 164,
+      "comment_count": 20,
+      "share_count": 16,
+      "favorite_count": 156,
+      "avg_view_proportion": 0.115201,
+      "avg_view_second": 8.943494,
+      "completion_rate": 0.017263,
+      "completion_rate_5s": 0.333214,
+      "bounce_rate_2s": 0.242321,
+      "like_rate": 0.01387,
+      "share_rate": 0.001353,
+      "fan_view_proportion": 0.001861,
+      "download_count": 0,
+      "dislike_count": 0
+    },
+    {
+      "id": "7654394094458745531",
+      "title": "你是在努力，还是在感动自己？ 你有没有过这种感觉——每天很忙、很努力，但停下来一看，什么也没做成。你不是懒，你是在假装努力。你一天的流程是不是这样？\n早上打开电脑，先刷一遍资讯，看看今天又发生了什么。然后学点新东西——装个工具、看篇干货、收藏一篇\"以后再看\"的文章。忙到下班，觉得自己今天很充实。但一个月后回头看：你收藏的干货一篇没打开，装的工具就用了一次，忙了三十天——结果还是原来那个结果。\n你不是不努力。你是不敢停下来面对那个事实：你一直在做低风险的事，不敢做高风险的事。\n你一直在不断的学习，却从来没想过怎么去用。\n我上个月就是这个状态。装Claude code、连飞书、设自动复盘、学提示词——十八般兵器全拉满。\n觉得自己终于上车了。然后有一天我停下来问自己：你学AI这一个月，到底产出了什么？\n一条能拿得出手的内容都没有。那一刻我突然懂了——AI解决的是效率问题，不是方向问题。它能帮你把一句话扩写成十句，但不能替你想出那一句话。就像你买了一整套顶级厨具，锅好刀快火猛——打开冰箱，空的。你没买菜。所以今天别学新工具了。先想清楚：你有什么，你会什么，你踩过什么坑。把这些先写下来。然后再问AI：帮我把它变得更好。工具从来不缺。缺的是你敢不敢先把自己的东西拿出来，再让它帮你放大。#女性知识觉醒 #女性成长实录 #女性成长碎碎念 #知识分享 #女性成长实录",
+      "create_time": "1782177505",
+      "create_time_readable": "06/23 09:18",
+      "duration_s": 109,
+      "duration_display": "1:49",
+      "cover_url": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oMpEzbDfFvkcOvzys9ISABHA66VIQoDfwqdsJE~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=uh4lyujHornNH4UT8bp6k5Uy3lM%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+      "view_count": 567,
+      "like_count": 4,
+      "comment_count": 0,
+      "share_count": 0,
+      "favorite_count": 1,
+      "avg_view_proportion": 0.071612,
+      "avg_view_second": 7.798574,
+      "completion_rate": 0.00565,
+      "completion_rate_5s": 0.409982,
+      "bounce_rate_2s": 0.215686,
+      "like_rate": 0.007055,
+      "share_rate": 0.0,
+      "fan_view_proportion": 0.042328,
+      "download_count": 0,
+      "dislike_count": 0
+    },
+    {
+      "id": "7654137921779979365",
+      "title": "为什么你收藏了很多干活，还是用不出来？ 把\"我的经历\"，变成\"你的答案\"。为什么你收藏了那么多干货，却还是不会用？我今天直接告诉你真相——因为你根本不是在学，你是在娱乐自己。你有没有这种情况？明明看了很多书，收藏了一堆干货。一闭上眼睛，脑袋空空，什么也记不住。我以前也是这样的。直到我看到一个说法才醒过来——任何少于三遍的学习，都是在玩。\n你以为你在学习，其实你只是在满足\"我在进步\"的错觉。看一遍叫新鲜，看两遍叫熟悉，看三遍就开始不耐烦，然后去找下一个新东西。但真正的掌握，至少需要5到7遍。我拿自己举个例子。\n以前我读书，第一遍：哇，这个观点太牛了。第二遍：嗯，懂了。第三遍：不想看了，换一本。看起来读了很多，实际上是走马观花。直到我换了一个方法：第一遍读完，马上合上书，把核心观点用自己的话复述出来——说不出来就重读。\n然后隔几天再看第二遍，这次不停下来思考，而是问自己：这个观点跟我以前的经验有什么关系？再隔几天看第三遍，尝试抛开书，从最基础的原理推导出结论。最后把它写成文章或者拍成视频发出去。同样一本书，我花了以前3倍的时间。但以前读完就忘，现在几年后还能讲给别人听。\n碎片化学习，等于往大脑里扔杂物。今天扔两根钢筋，明天扔两块砖头。时间久了什么也找不到。真正的学习像盖房子——先搭骨架，再填细节。慢，但稳。\n健身的人都知道，去一次健身房不会长肌肉。至少要练4到6周才开始看到变化。学英语的人都知道，背一遍单词不会记住。至少要重复7次才能变成长期记忆。学习也是一样。你不可能看一遍就掌握一个知识。别怪自己记不住——是你给的遍数不够。\n今天就可以做一件事：把你上周收藏的一篇文章翻出来，合上屏幕，试着复述它的核心观点。说不出来？再看一遍，再复述一遍。直到你能用自己的话讲清楚。不要担心慢。因为你是在扎根。那些你反复咀嚼的东西，最后会成为你的一部分，帮你看到别人看不见的风景。#女性知识觉醒 #女性成长女性共鸣 #实用方法 #女性觉醒 #实用方法推荐",
+      "create_time": "1782117860",
+      "create_time_readable": "06/22 16:44",
+      "duration_s": 154,
+      "duration_display": "2:34",
+      "cover_url": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/ocKtI4yvNGAe6QZJreLlT2oC5D2AfF44QjeVxI~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=mfPeRXJpMsW550CX4wfkc3hmY0A%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+      "view_count": 756,
+      "like_count": 11,
+      "comment_count": 0,
+      "share_count": 1,
+      "favorite_count": 6,
+      "avg_view_proportion": 0.066746,
+      "avg_view_second": 10.261119,
+      "completion_rate": 0.019667,
+      "completion_rate_5s": 0.335725,
+      "bounce_rate_2s": 0.274032,
+      "like_rate": 0.01455,
+      "share_rate": 0.001323,
+      "fan_view_proportion": 0.021164,
+      "download_count": 0,
+      "dislike_count": 0
+    },
+    {
+      "id": "7653488228826344954",
+      "title": "五步法拆解复制爆款视频 做口播这么久，有一件事我一直知道但一直没做——就是拆解爆款文案。为什么没做？因为我总觉得没步骤，不知道从哪下手。\n  但我后来发现一个问题：我不是没方法所以不做，我是没做所以没有方法。\n  我自己就有一个反例。之前我用 AI 自动写文章、排版配图、发草稿箱——那件事也不简单，但我做成了。因为我不是想好了再动，我是\n  先动手了，卡住了才找办法。步骤是做完之后才变清楚的。 \n  所以我把这个逻辑搬到了拆解爆款上，给自己定了一个特别简单的方法——一条视频拆五遍就够了。 \n  第一遍，看结构。开头多少秒、中间分几段、结尾怎么收。\n  第二遍，看钩子。第一句话说了什么，每一段的开头怎么让你不想划走。\n  第三遍，看情绪。他的语气、停顿、口语词——他是在教你，还是在跟你聊天。\n  第四遍，看你能拿走什么。开场方式、钩子类型、金句位置，勾出能用的。\n  第五遍，总结。写一句话——这条视频为什么火，再写出你拿走的三个东西。 \n  这个方法，跟我做绿化设计是一模一样的思路。设计的时候你拿到的永远只是一张效果图——你不可能一眼看完所有细节，你要先看布局\n  、再看主景树、再看空间氛围，一遍一遍拆，方案才慢慢成形。做内容，完全一样。 \n  模糊不会因为你思考而消失，只会因为你行动而消失。 \n  最差的结果是什么？就是你看懂了一条视频为什么火。这不亏！#口播短视频知识分享 #表达力提升 #拆解爆款视频 #口播 #女性成长",
+      "create_time": "1781966591",
+      "create_time_readable": "06/20 22:43",
+      "duration_s": 137,
+      "duration_display": "2:17",
+      "cover_url": "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oIqVeFD69AE20Qe4H2EIVYCApCiwviLBNqfSLI~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=8Gq2IkHFShoVHlGYMkUFh4k8XBo%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+      "view_count": 380,
+      "like_count": 8,
+      "comment_count": 2,
+      "share_count": 0,
+      "favorite_count": 4,
+      "avg_view_proportion": 0.068915,
+      "avg_view_second": 9.459716,
+      "completion_rate": 0.010667,
+      "completion_rate_5s": 0.298578,
+      "bounce_rate_2s": 0.42654,
+      "like_rate": 0.021053,
+      "share_rate": 0.0,
+      "fan_view_proportion": 0.063158,
+      "download_count": 0,
+      "dislike_count": 1
+    },
+    {
+      "id": "7653085458893877241",
+      "title": "女生别让你的手机成为粉色围墙。 别让算法困住自己#女性成长 #表达力提升 #女性成长 #女性力量 #做个很哇塞的女孩",
+      "create_time": "1781872813",
+      "create_time_readable": "06/19 20:40",
+      "duration_s": 112,
+      "duration_display": "1:52",
+      "cover_url": "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/o4Aa4TBxGQEkKi91jQYmhMAIGPOE8BBAUiUPa~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=G7sKsECIgJc%2BRx9S8IkVwJlecbg%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+      "view_count": 915,
+      "like_count": 8,
+      "comment_count": 0,
+      "share_count": 2,
+      "favorite_count": 3,
+      "avg_view_proportion": 0.075404,
+      "avg_view_second": 8.407494,
+      "completion_rate": 0.007238,
+      "completion_rate_5s": 0.32904,
+      "bounce_rate_2s": 0.259953,
+      "like_rate": 0.008743,
+      "share_rate": 0.002186,
+      "fan_view_proportion": 0.025137,
+      "download_count": 0,
+      "dislike_count": 1
+    },
+    {
+      "id": "7652746939331357541",
+      "title": "如何把日常生活变成你的自媒体素材 很多人问我：一个普通人，每天就是上班下班，哪来的素材？其实素材不在你有没有故事——在于你讲的事，跟别人有没有关系。我自己的方法就5步。\n第一步，记。不是记你今天干了什么。是记任何让你有情绪的瞬间。生气、惊讶、恍然大——哪怕就一句话，记下来。第二步，验。有灵感别急着拍。先去平台搜一搜，有没有人在聊这个话题。有人看，再做。没人看，换个角度再试。好选题不是想出来的，是验证出来的。\n第三步，说。这一步90%的人都跳了。别上来就写，打开手机录音，先把你想说的讲一遍。\n你会发现：写出来很顺的东西，说出来可能很绕。但你记住——说得顺的东西，写出来就差不到哪去。\n第四步，换人称。回头看一眼你的稿子——如果全是\"我\"、\"我觉得\"、\"我做了\"。那改成\"你遇到这种情况\"、\"这个时候你可以怎么做\"。全文视角一变，用户就觉得跟自己有关系了。\n第五步，给解法。前面讲了痛点，最后一定给一个动作。哪怕只是一句话，让用户知道可以怎么做。这5步走完，你再回头看你写的东西——已经不是流水账了。是一条别人愿意看完、愿意收藏的内容。最后记住一句话：把\"我的经历\"，变成\"你的答案\"。#女性知识觉醒 #日常表达练习 #日常分享经验交流 #输出观点 #出口成章练习",
+      "create_time": "1781793996",
+      "create_time_readable": "06/18 22:46",
+      "duration_s": 111,
+      "duration_display": "1:51",
+      "cover_url": "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oEsNoE1IDQdRABBPwEfMArBuNFfiRqEAo6D9Y0~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=8YxosXuotwZYA6bc14gw%2FT61L8E%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+      "view_count": 1516,
+      "like_count": 20,
+      "comment_count": 8,
+      "share_count": 2,
+      "favorite_count": 11,
+      "avg_view_proportion": 0.093236,
+      "avg_view_second": 10.380392,
+      "completion_rate": 0.020611,
+      "completion_rate_5s": 0.342484,
+      "bounce_rate_2s": 0.271242,
+      "like_rate": 0.013193,
+      "share_rate": 0.001319,
+      "fan_view_proportion": 0.019129,
+      "download_count": 0,
+      "dislike_count": 0
+    },
+    {
+      "id": "7652311093101494385",
+      "title": "如果你不上班，你会发现这个世界就是一个巨大的“骗局。 #女性知识觉醒 #真实职场事件 #真实案例分享 #女性觉醒",
+      "create_time": "1781692518",
+      "create_time_readable": "06/17 18:35",
+      "duration_s": 129,
+      "duration_display": "2:09",
+      "cover_url": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oIePUJQeBDMNgyATIQxBCbhk28WG7ZeQiPG585~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=TPzRN%2F941x%2FW2ft1%2BZ1fCq3eNN8%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+      "view_count": 1621,
+      "like_count": 17,
+      "comment_count": 2,
+      "share_count": 2,
+      "favorite_count": 3,
+      "avg_view_proportion": 0.224904,
+      "avg_view_second": 29.03517,
+      "completion_rate": 0.060052,
+      "completion_rate_5s": 0.529894,
+      "bounce_rate_2s": 0.212192,
+      "like_rate": 0.010487,
+      "share_rate": 0.001234,
+      "fan_view_proportion": 0.013572,
+      "download_count": 0,
+      "dislike_count": 1
+    },
+    {
+      "id": "7652016369945532901",
+      "title": "你之所以痛苦，是因为想象和现实不一样 #共鸣痛点 #女性口述 #知识女性智慧 #痛点共鸣 #女性成长思考",
+      "create_time": "1781623898",
+      "create_time_readable": "06/16 23:31",
+      "duration_s": 127,
+      "duration_display": "2:07",
+      "cover_url": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/osBqPevxAAT5D9qBwIFyM2eDif35yLWEEACBiQ~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=plKiPgV79jhi%2Bk%2BJB%2BdSxQP4Efs%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+      "view_count": 243,
+      "like_count": 7,
+      "comment_count": 0,
+      "share_count": 1,
+      "favorite_count": 2,
+      "avg_view_proportion": 0.064778,
+      "avg_view_second": 8.257028,
+      "completion_rate": 0.0125,
+      "completion_rate_5s": 0.26506,
+      "bounce_rate_2s": 0.381526,
+      "like_rate": 0.028807,
+      "share_rate": 0.004115,
+      "fan_view_proportion": 0.09465,
+      "download_count": 0,
+      "dislike_count": 0
+    },
+    {
+      "id": "7652014075627796153",
+      "title": "你之所以痛苦，是因为你的想象和现实不一样 #真实共鸣 #女性自我疗愈 #女性成长思考 #女性智慧每天学习一点点 #痛点共鸣",
+      "create_time": "1781623362",
+      "create_time_readable": "06/16 23:22",
+      "duration_s": 127,
+      "duration_display": "2:07",
+      "cover_url": "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oUWaeFD59AEHKIJzTxEEOnCAaBkwkfgXMqf45g~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=hUhaNm1fe%2FvoOZrjIprrwT2qaxk%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+      "view_count": 0,
+      "like_count": 1,
+      "comment_count": 0,
+      "share_count": 0,
+      "favorite_count": 1,
+      "avg_view_proportion": 0.046199,
+      "avg_view_second": 5.888889,
+      "completion_rate": 0.0,
+      "completion_rate_5s": 0.444444,
+      "bounce_rate_2s": 0.111111,
+      "like_rate": 0.0,
+      "share_rate": 0.0,
+      "fan_view_proportion": 0.0,
+      "download_count": 0,
+      "dislike_count": 0
+    },
+    {
+      "id": "7650515639664686245",
+      "title": "女孩子一定要早一点开窍！ 你努力了很久还是什么都没做成，不是因为你懒，是你的努力用错了地方！#干货分享 #女性成长#学习方法 #心得体会 #表达力提升",
+      "create_time": "1781274481",
+      "create_time_readable": "06/12 22:28",
+      "duration_s": 165,
+      "duration_display": "2:45",
+      "cover_url": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oguAcfBYYwG9DehQCO1EAxBnLELFIP6iqaZa1Z~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=YBD2xc90yLFjPbbF2YA5r6woiu0%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+      "view_count": 443,
+      "like_count": 6,
+      "comment_count": 0,
+      "share_count": 0,
+      "favorite_count": 4,
+      "avg_view_proportion": 0.037663,
+      "avg_view_second": 6.216981,
+      "completion_rate": 0.006645,
+      "completion_rate_5s": 0.235849,
+      "bounce_rate_2s": 0.355346,
+      "like_rate": 0.013544,
+      "share_rate": 0.0,
+      "fan_view_proportion": 0.031603,
+      "download_count": 0,
+      "dislike_count": 0
+    }
+  ],
+  "overview": {},
+  "_api_responses": {
+    "list": {
+      "BaseResp": {
+        "Extra": {
+          "traceparent": "02-0ef5a0d46ff33228635ed037056a794e-151128c3e966a9cc-05"
+        },
+        "StatusCode": 0,
+        "StatusMessage": ""
+      },
+      "has_more": true,
+      "items": [
+        {
+          "collaborative": false,
+          "cover": {
+            "uri": "tos-cn-p-0015c000-ce/oceQcEtcA2iIKBL18coiio4HEBCf3507DwBlA7",
+            "url_list": [
+              "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oceQcEtcA2iIKBL18coiio4HEBCf3507DwBlA7~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=5EiuBswOZGMBCELbjCkjV84YUP0%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+              "https://p9-sign.douyinpic.com/tos-cn-p-0015c000-ce/oceQcEtcA2iIKBL18coiio4HEBCf3507DwBlA7~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=%2Byrh4hynDfh5LejFyx4GUKRAK8Y%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+              "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oceQcEtcA2iIKBL18coiio4HEBCf3507DwBlA7~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=PDXvbxQ%2BajJK7zohY%2FXKDGtiQ%2FY%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+              "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oceQcEtcA2iIKBL18coiio4HEBCf3507DwBlA7~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1783558800&x-signature=qBFe2%2BYXDwPVTDld6vrAvcTiWUY%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE"
+            ]
+          },
+          "create_time": "1782289598",
+          "description": "这个模版治好了我的瞎忙 不花钱，不学新工具，每天只需要10分钟。我给自己做了一个模板，每天就填5个空： \n- 今天我做了什么（列3件）\n- 今天没做成什么（1件）\n- 今天最有价值的1件事（必须填）\n- 今天的一个觉察（一句话）\n- 明天最重要的一件事（必须填）#高效问答 #1分钟复盘 #高效复盘技巧 #高效测试方法 #提升自己",
+          "downloadable": true,
+          "id": "7654875535675831793",
+          "metrics": {
+            "avg_view_proportion": "0.115201",
+            "avg_view_second": "8.943494",
+            "bounce_rate_2s": "0.242321",
+            "comment_count": "20",
+            "comment_rate": "0.001691",
+            "completion_rate": "0.017263",
+            "completion_rate_5s": "0.333214",
+            "cover_show": "13",
+            "danmaku_count": "0",
+            "dislike_count": "0",
+            "dislike_rate": "0.000000",
+            "download_count": "0",
+            "fan_view_proportion": "0.001861",
+            "favorite_count": "156",
+            "favorite_rate": "0.013194",
+            "homepage_visit_count": "0",
+            "like_count": "164",
+            "like_rate": "0.013870",
+            "share_count": "16",
+            "share_rate": "0.001353",
+            "subscribe_count": "8",
+            "subscribe_rate": "0.000677",
+            "unsubscribe_count": "0",
+            "unsubscribe_rate": "0.000000",
+            "view_count": "11824"
+          },
+          "review": {
+            "status": 2
+          },
+          "type": 3,
+          "user_id": "2414971145688332",
+          "video_info": {
+            "duration": "77634",
+            "is_vr": false
+          },
+          "visibility": {
+            "close_friend": 0,
+            "part_see": 0,
+            "status": 1
+          }
+        },
+        {
+          "collaborative": false,
+          "cover": {
+            "uri": "tos-cn-p-0015c000-ce/oMpEzbDfFvkcOvzys9ISABHA66VIQoDfwqdsJE",
+            "url_list": [
+              "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oMpEzbDfFvkcOvzys9ISABHA66VIQoDfwqdsJE~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=uh4lyujHornNH4UT8bp6k5Uy3lM%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+              "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oMpEzbDfFvkcOvzys9ISABHA66VIQoDfwqdsJE~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=pjFNIQc4Bz5cYyvdQxZZxDr9Xu8%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+              "https://p3-sign.douyinpic.com/tos-cn-p-0015c000-ce/oMpEzbDfFvkcOvzys9ISABHA66VIQoDfwqdsJE~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=b8ak8Ru3yBQmP8SiRJTNi4C5mFc%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+              "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oMpEzbDfFvkcOvzys9ISABHA66VIQoDfwqdsJE~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1783558800&x-signature=g8Qs6AHfswDTODBu%2FWUwOCL%2FoWw%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE"
+            ]
+          },
+          "create_time": "1782177505",
+          "description": "你是在努力，还是在感动自己？ 你有没有过这种感觉——每天很忙、很努力，但停下来一看，什么也没做成。你不是懒，你是在假装努力。你一天的流程是不是这样？\n早上打开电脑，先刷一遍资讯，看看今天又发生了什么。然后学点新东西——装个工具、看篇干货、收藏一篇\"以后再看\"的文章。忙到下班，觉得自己今天很充实。但一个月后回头看：你收藏的干货一篇没打开，装的工具就用了一次，忙了三十天——结果还是原来那个结果。\n你不是不努力。你是不敢停下来面对那个事实：你一直在做低风险的事，不敢做高风险的事。\n你一直在不断的学习，却从来没想过怎么去用。\n我上个月就是这个状态。装Claude code、连飞书、设自动复盘、学提示词——十八般兵器全拉满。\n觉得自己终于上车了。然后有一天我停下来问自己：你学AI这一个月，到底产出了什么？\n一条能拿得出手的内容都没有。那一刻我突然懂了——AI解决的是效率问题，不是方向问题。它能帮你把一句话扩写成十句，但不能替你想出那一句话。就像你买了一整套顶级厨具，锅好刀快火猛——打开冰箱，空的。你没买菜。所以今天别学新工具了。先想清楚：你有什么，你会什么，你踩过什么坑。把这些先写下来。然后再问AI：帮我把它变得更好。工具从来不缺。缺的是你敢不敢先把自己的东西拿出来，再让它帮你放大。#女性知识觉醒 #女性成长实录 #女性成长碎碎念 #知识分享 #女性成长实录",
+          "downloadable": true,
+          "id": "7654394094458745531",
+          "metrics": {
+            "avg_view_proportion": "0.071612",
+            "avg_view_second": "7.798574",
+            "bounce_rate_2s": "0.215686",
+            "comment_count": "0",
+            "comment_rate": "0.000000",
+            "completion_rate": "0.005650",
+            "completion_rate_5s": "0.409982",
+            "cover_show": "8",
+            "danmaku_count": "0",
+            "dislike_count": "0",
+            "dislike_rate": "0.000000",
+            "download_count": "0",
+            "fan_view_proportion": "0.042328",
+            "favorite_count": "1",
+            "favorite_rate": "0.001764",
+            "homepage_visit_count": "1",
+            "like_count": "4",
+            "like_rate": "0.007055",
+            "share_count": "0",
+            "share_rate": "0.000000",
+            "subscribe_count": "0",
+            "subscribe_rate": "0.000000",
+            "unsubscribe_count": "0",
+            "unsubscribe_rate": "0.000000",
+            "view_count": "567"
+          },
+          "review": {
+            "status": 2
+          },
+          "type": 3,
+          "user_id": "2414971145688332",
+          "video_info": {
+            "duration": "108900",
+            "is_vr": false
+          },
+          "visibility": {
+            "close_friend": 0,
+            "part_see": 0,
+            "status": 1
+          }
+        },
+        {
+          "collaborative": false,
+          "cover": {
+            "uri": "tos-cn-p-0015c000-ce/ocKtI4yvNGAe6QZJreLlT2oC5D2AfF44QjeVxI",
+            "url_list": [
+              "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/ocKtI4yvNGAe6QZJreLlT2oC5D2AfF44QjeVxI~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=mfPeRXJpMsW550CX4wfkc3hmY0A%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+              "https://p3-sign.douyinpic.com/tos-cn-p-0015c000-ce/ocKtI4yvNGAe6QZJreLlT2oC5D2AfF44QjeVxI~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=nQi05CIf1pxUk%2FFkrmUmGs1DQAI%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+              "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/ocKtI4yvNGAe6QZJreLlT2oC5D2AfF44QjeVxI~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=8nO4E2AD2vsw1X2LawvCTIcL7Fk%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+              "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/ocKtI4yvNGAe6QZJreLlT2oC5D2AfF44QjeVxI~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1783558800&x-signature=Rcci7Hyi40qhps5bm28BdYzuBBI%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE"
+            ]
+          },
+          "create_time": "1782117860",
+          "description": "为什么你收藏了很多干活，还是用不出来？ 把\"我的经历\"，变成\"你的答案\"。为什么你收藏了那么多干货，却还是不会用？我今天直接告诉你真相——因为你根本不是在学，你是在娱乐自己。你有没有这种情况？明明看了很多书，收藏了一堆干货。一闭上眼睛，脑袋空空，什么也记不住。我以前也是这样的。直到我看到一个说法才醒过来——任何少于三遍的学习，都是在玩。\n你以为你在学习，其实你只是在满足\"我在进步\"的错觉。看一遍叫新鲜，看两遍叫熟悉，看三遍就开始不耐烦，然后去找下一个新东西。但真正的掌握，至少需要5到7遍。我拿自己举个例子。\n以前我读书，第一遍：哇，这个观点太牛了。第二遍：嗯，懂了。第三遍：不想看了，换一本。看起来读了很多，实际上是走马观花。直到我换了一个方法：第一遍读完，马上合上书，把核心观点用自己的话复述出来——说不出来就重读。\n然后隔几天再看第二遍，这次不停下来思考，而是问自己：这个观点跟我以前的经验有什么关系？再隔几天看第三遍，尝试抛开书，从最基础的原理推导出结论。最后把它写成文章或者拍成视频发出去。同样一本书，我花了以前3倍的时间。但以前读完就忘，现在几年后还能讲给别人听。\n碎片化学习，等于往大脑里扔杂物。今天扔两根钢筋，明天扔两块砖头。时间久了什么也找不到。真正的学习像盖房子——先搭骨架，再填细节。慢，但稳。\n健身的人都知道，去一次健身房不会长肌肉。至少要练4到6周才开始看到变化。学英语的人都知道，背一遍单词不会记住。至少要重复7次才能变成长期记忆。学习也是一样。你不可能看一遍就掌握一个知识。别怪自己记不住——是你给的遍数不够。\n今天就可以做一件事：把你上周收藏的一篇文章翻出来，合上屏幕，试着复述它的核心观点。说不出来？再看一遍，再复述一遍。直到你能用自己的话讲清楚。不要担心慢。因为你是在扎根。那些你反复咀嚼的东西，最后会成为你的一部分，帮你看到别人看不见的风景。#女性知识觉醒 #女性成长女性共鸣 #实用方法 #女性觉醒 #实用方法推荐",
+          "downloadable": true,
+          "id": "7654137921779979365",
+          "metrics": {
+            "avg_view_proportion": "0.066746",
+            "avg_view_second": "10.261119",
+            "bounce_rate_2s": "0.274032",
+            "comment_count": "0",
+            "comment_rate": "0.000000",
+            "completion_rate": "0.019667",
+            "completion_rate_5s": "0.335725",
+            "cover_show": "10",
+            "danmaku_count": "0",
+            "dislike_count": "0",
+            "dislike_rate": "0.000000",
+            "download_count": "0",
+            "fan_view_proportion": "0.021164",
+            "favorite_count": "6",
+            "favorite_rate": "0.007937",
+            "homepage_visit_count": "3",
+            "like_count": "11",
+            "like_rate": "0.014550",
+            "share_count": "1",
+            "share_rate": "0.001323",
+            "subscribe_count": "0",
+            "subscribe_rate": "0.000000",
+            "unsubscribe_count": "0",
+            "unsubscribe_rate": "0.000000",
+            "view_count": "756"
+          },
+          "review": {
+            "status": 2
+          },
+          "type": 3,
+          "user_id": "2414971145688332",
+          "video_info": {
+            "duration": "153734",
+            "is_vr": false
+          },
+          "visibility": {
+            "close_friend": 0,
+            "part_see": 0,
+            "status": 1
+          }
+        },
+        {
+          "collaborative": false,
+          "cover": {
+            "uri": "tos-cn-p-0015c000-ce/oIqVeFD69AE20Qe4H2EIVYCApCiwviLBNqfSLI",
+            "url_list": [
+              "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oIqVeFD69AE20Qe4H2EIVYCApCiwviLBNqfSLI~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=8Gq2IkHFShoVHlGYMkUFh4k8XBo%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+              "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oIqVeFD69AE20Qe4H2EIVYCApCiwviLBNqfSLI~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=VcPfa63xCV8eVWZDSXCmEKYgm3M%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+              "https://p5-sign.douyinpic.com/tos-cn-p-0015c000-ce/oIqVeFD69AE20Qe4H2EIVYCApCiwviLBNqfSLI~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=lhV3baR%2FPekRebnqNmgQ%2Blf%2B86s%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+              "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oIqVeFD69AE20Qe4H2EIVYCApCiwviLBNqfSLI~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1783558800&x-signature=yDirEzNv2%2FnbjgE3NK4EFfE30kg%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE"
+            ]
+          },
+          "create_time": "1781966591",
+          "description": "五步法拆解复制爆款视频 做口播这么久，有一件事我一直知道但一直没做——就是拆解爆款文案。为什么没做？因为我总觉得没步骤，不知道从哪下手。\n  但我后来发现一个问题：我不是没方法所以不做，我是没做所以没有方法。\n  我自己就有一个反例。之前我用 AI 自动写文章、排版配图、发草稿箱——那件事也不简单，但我做成了。因为我不是想好了再动，我是\n  先动手了，卡住了才找办法。步骤是做完之后才变清楚的。 \n  所以我把这个逻辑搬到了拆解爆款上，给自己定了一个特别简单的方法——一条视频拆五遍就够了。 \n  第一遍，看结构。开头多少秒、中间分几段、结尾怎么收。\n  第二遍，看钩子。第一句话说了什么，每一段的开头怎么让你不想划走。\n  第三遍，看情绪。他的语气、停顿、口语词——他是在教你，还是在跟你聊天。\n  第四遍，看你能拿走什么。开场方式、钩子类型、金句位置，勾出能用的。\n  第五遍，总结。写一句话——这条视频为什么火，再写出你拿走的三个东西。 \n  这个方法，跟我做绿化设计是一模一样的思路。设计的时候你拿到的永远只是一张效果图——你不可能一眼看完所有细节，你要先看布局\n  、再看主景树、再看空间氛围，一遍一遍拆，方案才慢慢成形。做内容，完全一样。 \n  模糊不会因为你思考而消失，只会因为你行动而消失。 \n  最差的结果是什么？就是你看懂了一条视频为什么火。这不亏！#口播短视频知识分享 #表达力提升 #拆解爆款视频 #口播 #女性成长",
+          "downloadable": true,
+          "id": "7653488228826344954",
+          "metrics": {
+            "avg_view_proportion": "0.068915",
+            "avg_view_second": "9.459716",
+            "bounce_rate_2s": "0.426540",
+            "comment_count": "2",
+            "comment_rate": "0.005263",
+            "completion_rate": "0.010667",
+            "completion_rate_5s": "0.298578",
+            "cover_show": "7",
+            "danmaku_count": "0",
+            "dislike_count": "1",
+            "dislike_rate": "0.002632",
+            "download_count": "0",
+            "fan_view_proportion": "0.063158",
+            "favorite_count": "4",
+            "favorite_rate": "0.010526",
+            "homepage_visit_count": "16",
+            "like_count": "8",
+            "like_rate": "0.021053",
+            "share_count": "0",
+            "share_rate": "0.000000",
+            "subscribe_count": "1",
+            "subscribe_rate": "0.002632",
+            "unsubscribe_count": "1",
+            "unsubscribe_rate": "0.002632",
+            "view_count": "380"
+          },
+          "review": {
+            "status": 2
+          },
+          "type": 3,
+          "user_id": "2414971145688332",
+          "video_info": {
+            "duration": "137267",
+            "is_vr": false
+          },
+          "visibility": {
+            "close_friend": 0,
+            "part_see": 0,
+            "status": 1
+          }
+        },
+        {
+          "collaborative": false,
+          "cover": {
+            "uri": "tos-cn-p-0015c000-ce/o4Aa4TBxGQEkKi91jQYmhMAIGPOE8BBAUiUPa",
+            "url_list": [
+              "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/o4Aa4TBxGQEkKi91jQYmhMAIGPOE8BBAUiUPa~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=G7sKsECIgJc%2BRx9S8IkVwJlecbg%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+              "https://p3-sign.douyinpic.com/tos-cn-p-0015c000-ce/o4Aa4TBxGQEkKi91jQYmhMAIGPOE8BBAUiUPa~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=qXBqDHwUjBRbI7%2BaiEl%2FHUT9Vnk%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+              "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/o4Aa4TBxGQEkKi91jQYmhMAIGPOE8BBAUiUPa~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=xorFcLfBfcCbao%2BPB4rmpqWqB98%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+              "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/o4Aa4TBxGQEkKi91jQYmhMAIGPOE8BBAUiUPa~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1783558800&x-signature=2hOkB9KN8kvTT0Wv7XsbdgO3zJ4%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE"
+            ]
+          },
+          "create_time": "1781872813",
+          "description": "女生别让你的手机成为粉色围墙。 别让算法困住自己#女性成长 #表达力提升 #女性成长 #女性力量 #做个很哇塞的女孩",
+          "downloadable": true,
+          "id": "7653085458893877241",
+          "metrics": {
+            "avg_view_proportion": "0.075404",
+            "avg_view_second": "8.407494",
+            "bounce_rate_2s": "0.259953",
+            "comment_count": "0",
+            "comment_rate": "0.000000",
+            "completion_rate": "0.007238",
+            "completion_rate_5s": "0.329040",
+            "cover_show": "7",
+            "danmaku_count": "0",
+            "dislike_count": "1",
+            "dislike_rate": "0.001093",
+            "download_count": "0",
+            "fan_view_proportion": "0.025137",
+            "favorite_count": "3",
+            "favorite_rate": "0.003279",
+            "homepage_visit_count": "6",
+            "like_count": "8",
+            "like_rate": "0.008743",
+            "share_count": "2",
+            "share_rate": "0.002186",
+            "subscribe_count": "0",
+            "subscribe_rate": "0.000000",
+            "unsubscribe_count": "0",
+            "unsubscribe_rate": "0.000000",
+            "view_count": "915"
+          },
+          "review": {
+            "status": 2
+          },
+          "type": 3,
+          "user_id": "2414971145688332",
+          "video_info": {
+            "duration": "111500",
+            "is_vr": false
+          },
+          "visibility": {
+            "close_friend": 0,
+            "part_see": 0,
+            "status": 1
+          }
+        },
+        {
+          "collaborative": false,
+          "cover": {
+            "uri": "tos-cn-p-0015c000-ce/oEsNoE1IDQdRABBPwEfMArBuNFfiRqEAo6D9Y0",
+            "url_list": [
+              "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oEsNoE1IDQdRABBPwEfMArBuNFfiRqEAo6D9Y0~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=8YxosXuotwZYA6bc14gw%2FT61L8E%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+              "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oEsNoE1IDQdRABBPwEfMArBuNFfiRqEAo6D9Y0~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=%2F5hlv55VT2QXsylymBmO%2BJkW1CQ%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+              "https://p3-sign.douyinpic.com/tos-cn-p-0015c000-ce/oEsNoE1IDQdRABBPwEfMArBuNFfiRqEAo6D9Y0~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=x0qvWBPFWahPZIyHDfaLr%2FlLmnM%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+              "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oEsNoE1IDQdRABBPwEfMArBuNFfiRqEAo6D9Y0~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1783558800&x-signature=410e1xhQUDLpXK5%2FMwYzh67yjcE%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE"
+            ]
+          },
+          "create_time": "1781793996",
+          "description": "如何把日常生活变成你的自媒体素材 很多人问我：一个普通人，每天就是上班下班，哪来的素材？其实素材不在你有没有故事——在于你讲的事，跟别人有没有关系。我自己的方法就5步。\n第一步，记。不是记你今天干了什么。是记任何让你有情绪的瞬间。生气、惊讶、恍然大——哪怕就一句话，记下来。第二步，验。有灵感别急着拍。先去平台搜一搜，有没有人在聊这个话题。有人看，再做。没人看，换个角度再试。好选题不是想出来的，是验证出来的。\n第三步，说。这一步90%的人都跳了。别上来就写，打开手机录音，先把你想说的讲一遍。\n你会发现：写出来很顺的东西，说出来可能很绕。但你记住——说得顺的东西，写出来就差不到哪去。\n第四步，换人称。回头看一眼你的稿子——如果全是\"我\"、\"我觉得\"、\"我做了\"。那改成\"你遇到这种情况\"、\"这个时候你可以怎么做\"。全文视角一变，用户就觉得跟自己有关系了。\n第五步，给解法。前面讲了痛点，最后一定给一个动作。哪怕只是一句话，让用户知道可以怎么做。这5步走完，你再回头看你写的东西——已经不是流水账了。是一条别人愿意看完、愿意收藏的内容。最后记住一句话：把\"我的经历\"，变成\"你的答案\"。#女性知识觉醒 #日常表达练习 #日常分享经验交流 #输出观点 #出口成章练习",
+          "downloadable": true,
+          "id": "7652746939331357541",
+          "metrics": {
+            "avg_view_proportion": "0.093236",
+            "avg_view_second": "10.380392",
+            "bounce_rate_2s": "0.271242",
+            "comment_count": "8",
+            "comment_rate": "0.005277",
+            "completion_rate": "0.020611",
+            "completion_rate_5s": "0.342484",
+            "cover_show": "9",
+            "danmaku_count": "0",
+            "dislike_count": "0",
+            "dislike_rate": "0.000000",
+            "download_count": "0",
+            "fan_view_proportion": "0.019129",
+            "favorite_count": "11",
+            "favorite_rate": "0.007256",
+            "homepage_visit_count": "27",
+            "like_count": "20",
+            "like_rate": "0.013193",
+            "share_count": "2",
+            "share_rate": "0.001319",
+            "subscribe_count": "1",
+            "subscribe_rate": "0.000660",
+            "unsubscribe_count": "0",
+            "unsubscribe_rate": "0.000000",
+            "view_count": "1516"
+          },
+          "review": {
+            "status": 2
+          },
+          "type": 3,
+          "user_id": "2414971145688332",
+          "video_info": {
+            "duration": "111334",
+            "is_vr": false
+          },
+          "visibility": {
+            "close_friend": 0,
+            "part_see": 0,
+            "status": 1
+          }
+        },
+        {
+          "collaborative": false,
+          "cover": {
+            "uri": "tos-cn-p-0015c000-ce/oIePUJQeBDMNgyATIQxBCbhk28WG7ZeQiPG585",
+            "url_list": [
+              "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oIePUJQeBDMNgyATIQxBCbhk28WG7ZeQiPG585~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=TPzRN%2F941x%2FW2ft1%2BZ1fCq3eNN8%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+              "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oIePUJQeBDMNgyATIQxBCbhk28WG7ZeQiPG585~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=4vS8MBd5tVug0JICM3w93XFHz44%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+              "https://p3-sign.douyinpic.com/tos-cn-p-0015c000-ce/oIePUJQeBDMNgyATIQxBCbhk28WG7ZeQiPG585~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=SE3VGCvE%2BUWNsPRSIISyD9CpHRY%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+              "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oIePUJQeBDMNgyATIQxBCbhk28WG7ZeQiPG585~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1783558800&x-signature=Q%2BfHn8aCksk5vvlkqFfjhSQQvY0%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE"
+            ]
+          },
+          "create_time": "1781692518",
+          "description": "如果你不上班，你会发现这个世界就是一个巨大的“骗局。 #女性知识觉醒 #真实职场事件 #真实案例分享 #女性觉醒",
+          "downloadable": true,
+          "id": "7652311093101494385",
+          "metrics": {
+            "avg_view_proportion": "0.224904",
+            "avg_view_second": "29.035170",
+            "bounce_rate_2s": "0.212192",
+            "comment_count": "2",
+            "comment_rate": "0.001234",
+            "completion_rate": "0.060052",
+            "completion_rate_5s": "0.529894",
+            "cover_show": "19",
+            "danmaku_count": "0",
+            "dislike_count": "1",
+            "dislike_rate": "0.000617",
+            "download_count": "0",
+            "fan_view_proportion": "0.013572",
+            "favorite_count": "3",
+            "favorite_rate": "0.001851",
+            "homepage_visit_count": "19",
+            "like_count": "17",
+            "like_rate": "0.010487",
+            "share_count": "2",
+            "share_rate": "0.001234",
+            "subscribe_count": "0",
+            "subscribe_rate": "0.000000",
+            "unsubscribe_count": "0",
+            "unsubscribe_rate": "0.000000",
+            "view_count": "1621"
+          },
+          "review": {
+            "status": 2
+          },
+          "type": 3,
+          "user_id": "2414971145688332",
+          "video_info": {
+            "duration": "129100",
+            "is_vr": false
+          },
+          "visibility": {
+            "close_friend": 0,
+            "part_see": 0,
+            "status": 1
+          }
+        },
+        {
+          "collaborative": false,
+          "cover": {
+            "uri": "tos-cn-p-0015c000-ce/osBqPevxAAT5D9qBwIFyM2eDif35yLWEEACBiQ",
+            "url_list": [
+              "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/osBqPevxAAT5D9qBwIFyM2eDif35yLWEEACBiQ~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=plKiPgV79jhi%2Bk%2BJB%2BdSxQP4Efs%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+              "https://p3-sign.douyinpic.com/tos-cn-p-0015c000-ce/osBqPevxAAT5D9qBwIFyM2eDif35yLWEEACBiQ~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=pcx9oEb4lBKsB3%2FT92v1lzv8brM%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+              "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/osBqPevxAAT5D9qBwIFyM2eDif35yLWEEACBiQ~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=a4ejLwG%2FK%2BHaImZrvWhYf2Zc4pI%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+              "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/osBqPevxAAT5D9qBwIFyM2eDif35yLWEEACBiQ~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1783558800&x-signature=9P7aS5EM2AyZKWKVOs%2FaZP9P87g%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE"
+            ]
+          },
+          "create_time": "1781623898",
+          "description": "你之所以痛苦，是因为想象和现实不一样 #共鸣痛点 #女性口述 #知识女性智慧 #痛点共鸣 #女性成长思考",
+          "downloadable": true,
+          "id": "7652016369945532901",
+          "metrics": {
+            "avg_view_proportion": "0.064778",
+            "avg_view_second": "8.257028",
+            "bounce_rate_2s": "0.381526",
+            "comment_count": "0",
+            "comment_rate": "0.000000",
+            "completion_rate": "0.012500",
+            "completion_rate_5s": "0.265060",
+            "cover_show": "7",
+            "danmaku_count": "0",
+            "dislike_count": "0",
+            "dislike_rate": "0.000000",
+            "download_count": "0",
+            "fan_view_proportion": "0.094650",
+            "favorite_count": "2",
+            "favorite_rate": "0.008230",
+            "homepage_visit_count": "4",
+            "like_count": "7",
+            "like_rate": "0.028807",
+            "share_count": "1",
+            "share_rate": "0.004115",
+            "subscribe_count": "0",
+            "subscribe_rate": "0.000000",
+            "unsubscribe_count": "0",
+            "unsubscribe_rate": "0.000000",
+            "view_count": "243"
+          },
+          "review": {
+            "status": 2
+          },
+          "type": 3,
+          "user_id": "2414971145688332",
+          "video_info": {
+            "duration": "127467",
+            "is_vr": false
+          },
+          "visibility": {
+            "close_friend": 0,
+            "part_see": 0,
+            "status": 1
+          }
+        },
+        {
+          "collaborative": false,
+          "cover": {
+            "uri": "tos-cn-p-0015c000-ce/oUWaeFD59AEHKIJzTxEEOnCAaBkwkfgXMqf45g",
+            "url_list": [
+              "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oUWaeFD59AEHKIJzTxEEOnCAaBkwkfgXMqf45g~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=hUhaNm1fe%2FvoOZrjIprrwT2qaxk%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+              "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oUWaeFD59AEHKIJzTxEEOnCAaBkwkfgXMqf45g~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=J%2FH8DlcQy3y2sw1Mi5txPYixHHw%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+              "https://p3-sign.douyinpic.com/tos-cn-p-0015c000-ce/oUWaeFD59AEHKIJzTxEEOnCAaBkwkfgXMqf45g~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=eRcGep2sG7dVOEW%2B9hGjLbzkxSg%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+              "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oUWaeFD59AEHKIJzTxEEOnCAaBkwkfgXMqf45g~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1783558800&x-signature=t28G2PkbpwNuYPgw%2FDYf7sa3%2BKc%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE"
+            ]
+          },
+          "create_time": "1781623362",
+          "description": "你之所以痛苦，是因为你的想象和现实不一样 #真实共鸣 #女性自我疗愈 #女性成长思考 #女性智慧每天学习一点点 #痛点共鸣",
+          "downloadable": true,
+          "id": "7652014075627796153",
+          "metrics": {
+            "avg_view_proportion": "0.046199",
+            "avg_view_second": "5.888889",
+            "bounce_rate_2s": "0.111111",
+            "comment_count": "0",
+            "comment_rate": "",
+            "completion_rate": "0.000000",
+            "completion_rate_5s": "0.444444",
+            "cover_show": "0",
+            "danmaku_count": "0",
+            "dislike_count": "0",
+            "dislike_rate": "",
+            "download_count": "0",
+            "fan_view_proportion": "0.000000",
+            "favorite_count": "1",
+            "favorite_rate": "",
+            "homepage_visit_count": "0",
+            "like_count": "1",
+            "like_rate": "",
+            "share_count": "0",
+            "share_rate": "",
+            "subscribe_count": "0",
+            "subscribe_rate": "",
+            "unsubscribe_count": "0",
+            "unsubscribe_rate": "",
+            "view_count": "0"
+          },
+          "review": {
+            "status": 2
+          },
+          "type": 3,
+          "user_id": "2414971145688332",
+          "video_info": {
+            "duration": "127467",
+            "is_vr": false
+          },
+          "visibility": {
+            "close_friend": 0,
+            "part_see": 0,
+            "status": 3
+          }
+        },
+        {
+          "collaborative": false,
+          "cover": {
+            "uri": "tos-cn-p-0015c000-ce/oguAcfBYYwG9DehQCO1EAxBnLELFIP6iqaZa1Z",
+            "url_list": [
+              "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oguAcfBYYwG9DehQCO1EAxBnLELFIP6iqaZa1Z~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=YBD2xc90yLFjPbbF2YA5r6woiu0%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+              "https://p3-sign.douyinpic.com/tos-cn-p-0015c000-ce/oguAcfBYYwG9DehQCO1EAxBnLELFIP6iqaZa1Z~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=1HuIXCQj0G9egCkJpwS1Trv4%2Fd8%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+              "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oguAcfBYYwG9DehQCO1EAxBnLELFIP6iqaZa1Z~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&x-expires=1783558800&x-signature=7F2zfFFoB%2BlL7JaK7stvr6gYYfA%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE",
+              "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oguAcfBYYwG9DehQCO1EAxBnLELFIP6iqaZa1Z~tplv-dy-resize-walign-adapt-aq:540:q75.jpeg?lk3s=138a59ce&x-expires=1783558800&x-signature=x9gg68ZBQAmPKzWXQgPtDVKsbjY%3D&from=327834062&s=PackSourceEnum_CREATOR_CENTER&se=false&sc=cover&biz_tag=aweme_video&l=20260625093249584432C2A1C0164A84CE"
+            ]
+          },
+          "create_time": "1781274481",
+          "description": "女孩子一定要早一点开窍！ 你努力了很久还是什么都没做成，不是因为你懒，是你的努力用错了地方！#干货分享 #女性成长#学习方法 #心得体会 #表达力提升",
+          "downloadable": true,
+          "id": "7650515639664686245",
+          "metrics": {
+            "avg_view_proportion": "0.037663",
+            "avg_view_second": "6.216981",
+            "bounce_rate_2s": "0.355346",
+            "comment_count": "0",
+            "comment_rate": "0.000000",
+            "completion_rate": "0.006645",
+            "completion_rate_5s": "0.235849",
+            "cover_show": "10",
+            "danmaku_count": "0",
+            "dislike_count": "0",
+            "dislike_rate": "0.000000",
+            "download_count": "0",
+            "fan_view_proportion": "0.031603",
+            "favorite_count": "4",
+            "favorite_rate": "0.009029",
+            "homepage_visit_count": "1",
+            "like_count": "6",
+            "like_rate": "0.013544",
+            "share_count": "0",
+            "share_rate": "0.000000",
+            "subscribe_count": "0",
+            "subscribe_rate": "0.000000",
+            "unsubscribe_count": "0",
+            "unsubscribe_rate": "0.000000",
+            "view_count": "443"
+          },
+          "review": {
+            "status": 2
+          },
+          "type": 3,
+          "user_id": "2414971145688332",
+          "video_info": {
+            "duration": "165067",
+            "is_vr": false
+          },
+          "visibility": {
+            "close_friend": 0,
+            "part_see": 0,
+            "status": 1
+          }
+        }
+      ],
+      "max_cursor": "1781274481000",
+      "min_cursor": "1779724800000",
+      "status_code": 0,
+      "status_msg": "",
+      "total": 10
+    }
+  },
+  "_body_preview": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n高清发布首页活动管理内容管理作品管理合集管理共创中心原创保护中心互动管理数据中心变现中心创作中心通知网址抖音抖音创作者中心/*! Micro front-end */body{--semi-transform_scale-none:scale(1,1);--semi-transform_scale-small:scale(1,1);--semi-transform_scale-medium:scale(1,1);--semi-transform_scale-large:scale(1,1);--semi-transform-rotate-none:rotate(0deg);--semi-transform_rotate-clockwise90deg:rotate(90deg);--semi-transform_rotate-clockwise180deg:rotate(180deg);--semi-transform_rotate-clockwise270deg:rotate(270deg);--semi-transform_rotate-clo"
+}
